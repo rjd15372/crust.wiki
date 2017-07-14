@@ -6,4 +6,15 @@ Ceph is constituted by several components, and its deployment procedure also inv
 To handle the deployment complexity, several projects were developed to help the user in the task of deploying Ceph in a cluster of computers.
 
 
+### Ceph Deployment Abstraction
+
+**Resources:**
+* Computer Node
+  * Disk Drive
+  * Memory
+  * CPU
+  * Network device
+
+**Actions:**
+
 
