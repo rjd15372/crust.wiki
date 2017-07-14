@@ -16,5 +16,17 @@ To handle the deployment complexity, several projects were developed to help the
   * Network device
 
 **Actions:**
+* show resources
+* validate resource allocation
+* deploy ceph
+* undeploy (keep data)
+* purge ceph
 
+**Deployment States:**
+* Provisioning
+* Deploying Mons
+* Deploying OSDs
+* Deploying Mgrs
+* Deploying RGW
+* Deploying MDS
 
